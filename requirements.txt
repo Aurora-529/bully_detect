@@ -1,0 +1,14 @@
+numpy
+pandas
+scikit-learn
+tensorflow
+keras
+nltk
+python-dotenv
+SpeechRecognition
+pydub
+jieba
+ultralytics
+opencv-python
+torch
+torchvision
